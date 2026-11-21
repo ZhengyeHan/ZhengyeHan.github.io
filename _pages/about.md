@@ -152,10 +152,12 @@ header:
 
 During my undergraduate studies, I had the privilege to join the Center on Frontiers of Computing Studies ([CFCS](https://cfcs.pku.edu.cn/)) at Peking University, working in the [daGAME](https://dagame.pku.edu.cn/) lab, where I focused on Reinforcement Learning and game theory. I am deeply grateful to Professor [Xiaotie Deng](https://cfcs.pku.edu.cn/english/people/faculty/xiaotiedeng/index.htm) for providing me with invaluable research and internship opportunities during this time. I would also like to extend my sincere thanks to Dr.[Zhijian Duan](https://zjduan.github.io/) for his important guidance throughout my time in the lab. 
 
-My research focuses on the following topics:
 
-- **Multi-Agent Systems:** Understanding strategic interaction, coordination, and institutional mechanisms among intelligent agents, with a particular focus on diagnosing where and why multi-agent systems fail.
-- **Reinforcement Learning:** Developing learning and planning methods for complex, interactive environments, with an emphasis on real-world applications such as large-scale auctions and autonomous driving.
+
+My research focuses on the following area:
+
+- **Multi-Agent Systems:** Understanding how intelligent agents interact, coordinate, and exhibit collective behaviors, with a particular focus on **AI safety, institutional design and failure diagnosis** to build safer, more reliable, and trustworthy multi-agent systems.
+
 
 
 Beyond AI, I draw inspiration from economics, physics, and biology.
