@@ -328,17 +328,9 @@ For more details, please check my [LinkedIn](https://www.linkedin.com/in/zhengye
   <div class="fullwidth-content">
     <h2 class="fullwidth-title">InstitutionLab: Learning Collective Intelligence from Nature (in progress)</h2>
     <p class="fullwidth-desc">
-      I think of nature as the greatest designer of collective intelligence. An ant colony has no central planner,
-      yet it finds food, abandons exhausted sources and recovers when the world changes, because simple agents read
-      and write shared traces in their environment. I believe the principles of such emergence are already written
-      into the natural world, and studying them is how I want to understand, diagnose and design multi-agent systems.
-    </p>
-    <p class="fullwidth-desc">
-      InstitutionLab is the simulator I am building for this. Agents combine private memory, direct messages and a
-      shared pheromone-like trail, while the rules that govern this shared state, such as how long traces last or
-      what must be verified, are explicit, versioned and replayable. My first pre-registered experiments showed that
-      agents can follow a shared trail heavily without gathering more food, so I now measure what a shared memory
-      contributes, not how often it is used.
+  Nature offers remarkable examples of collective intelligence. Ant colonies coordinate, adapt, and recover without central control, relying on simple interactions and shared environmental traces.
+        
+  Inspired by this, I am building InstitutionLab, a simulator for understanding, diagnosing, and designing multi-agent systems. Agents interact through private memory, direct messages, and shared pheromone-like trails governed by explicit, replayable rules. Early experiments revealed that heavy reliance on shared memory does not necessarily improve collective performance, motivating a focus on what shared memory actually contributes, rather than how often it is used.
     </p>
   </div>
 </div>
