@@ -141,10 +141,17 @@ header:
 
 <div class="hero-section">
   <div class="hero-text">
-    <p>Hello, I am Zhengye Han (韩政业), a second-year PhD student at <a href="https://www.nyu.edu/">New York University</a>. <p>My academic journey in game theory began under the guidance of Professor <a href="http://en.sem.bjtu.edu.cn/show-910-467.html">Zhigang Cao</a>, who introduced me to the field during my undergraduate studies.</p>
+    <p>
+      Hello, I am Zhengye Han (韩政业), a second-year PhD student at
+      <a href="https://www.nyu.edu/">New York University</a>.
+      My academic journey in game theory began under the guidance of Professor
+      <a href="http://en.sem.bjtu.edu.cn/show-910-467.html">Zhigang Cao</a>,
+      who introduced me to the field during my undergraduate studies.
+    </p>
   </div>
+
   <div class="hero-logo">
-    <a href="https://www.nyu.edu/" target="_blank">
+    <a href="https://www.nyu.edu/" target="_blank" rel="noopener noreferrer">
       <img src="/images/nyu_logo.png" alt="New York University Logo">
     </a>
   </div>
